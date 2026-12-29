@@ -1,0 +1,1144 @@
+@import 'tailwindcss';
+
+:root {
+  --black: #09090b;
+  --secondary: #18181b;
+  --card: #27272a;
+  --text: #fafafa;
+  --muted: #fff;
+  --red: #dc2626;
+  --blue: #2563eb;
+  font-family:
+    Inter,
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    sans-serif;
+  color: var(--text);
+  background: var(--black);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 3px;
+}
+html {
+  scroll-behavior: smooth;
+  background: var(--black);
+}
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--black);
+}
+body,
+button,
+a {
+  cursor: default;
+}
+a,
+button {
+  cursor: pointer;
+}
+a {
+  color: inherit;
+}
+img {
+  max-width: 100%;
+  display: block;
+}
+button {
+  font: inherit;
+}
+
+.skip-link {
+  position: fixed;
+  left: 1rem;
+  top: -5rem;
+  z-index: 100;
+  background: var(--text);
+  color: var(--black);
+  padding: 0.75rem 1rem;
+}
+.skip-link:focus {
+  top: 1rem;
+}
+
+.site-header {
+  position: fixed;
+  z-index: 50;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4vw;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(9, 9, 11, 0.82);
+  backdrop-filter: blur(16px);
+}
+.brand {
+  font-size: 1.25rem;
+  font-weight: 900;
+  text-decoration: none;
+  letter-spacing: -0.06em;
+}
+.brand span {
+  color: var(--red);
+}
+.site-header nav {
+  display: flex;
+  gap: clamp(0.75rem, 2vw, 2rem);
+}
+.site-header nav a {
+  color: var(--muted);
+  font-size: 0.78rem;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+.site-header nav a:hover,
+.site-header nav a.router-link-active {
+  color: var(--text);
+}
+.menu-button {
+  display: none;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+}
+
+.hero-section {
+  min-height: 100svh;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: end;
+  gap: 4vw;
+  padding: 120px 7vw 4vw;
+  overflow: hidden;
+  background: radial-gradient(circle at 78% 45%, rgba(220, 38, 38, 0.14), transparent 22%);
+}
+.eyebrow {
+  color: var(--red);
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-weight: 800;
+  font-size: 0.72rem;
+}
+.hero-section h1 {
+  margin: 0.3em 0 0.08em;
+  font-size: clamp(4.8rem, 10vw, 9.5rem);
+  line-height: 0.82;
+  letter-spacing: -0.09em;
+}
+.hero-tagline {
+  margin: 1.2rem 0 0.5rem;
+  font-size: clamp(2.1rem, 4.5vw, 4.8rem);
+  line-height: 1;
+  letter-spacing: -0.055em;
+}
+.hero-tagline strong {
+  color: var(--red);
+}
+.hero-role {
+  max-width: 580px;
+  color: var(--muted);
+  font-size: clamp(1.05rem, 1.6vw, 1.35rem);
+}
+.hero-actions,
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0.8rem 1.15rem;
+  border: 1px solid transparent;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 0.88rem;
+}
+.button-primary {
+  background: var(--red);
+  color: white;
+}
+.button-primary:hover {
+  background: #ef4444;
+}
+.button-secondary {
+  border-color: rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.03);
+}
+.button-secondary:hover {
+  border-color: var(--blue);
+}
+
+.hero-portrait {
+  min-height: 580px;
+  width: 100%;
+  align-self: stretch;
+  position: relative;
+  margin: 0;
+  overflow: hidden;
+}
+.hero-image {
+  width: 100%;
+  height: min(72vh, 680px);
+  object-fit: cover;
+  object-position: center 55%;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+}
+.section {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 5.5rem 7vw;
+}
+.section-heading {
+  margin-bottom: 2.5rem;
+}
+.section-heading h2,
+.football-heading h2,
+.international-section h2,
+.contact-section h2 {
+  margin: 0.35rem 0 0;
+  font-size: clamp(3rem, 7vw, 6.5rem);
+  line-height: 0.92;
+  letter-spacing: -0.065em;
+}
+.section-editorial {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 7vw;
+  padding-top: 4rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+.section-editorial h2 {
+  font-size: clamp(3rem, 6vw, 5.5rem);
+  line-height: 0.95;
+  letter-spacing: -0.055em;
+}
+.editorial-copy {
+  max-width: 680px;
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1.75;
+}
+.editorial-copy p {
+  margin: 0 0 1.2rem;
+}
+.editorial-copy .lead {
+  color: var(--text);
+  font-size: 1.65rem;
+  line-height: 1.3;
+}
+.interest-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  padding: 1.5rem 0 0;
+}
+.interest-list li {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0.55rem 0.75rem;
+  color: var(--text);
+  font-size: 0.82rem;
+}
+
+.education-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+.education-card {
+  min-height: 0;
+  padding: 2rem;
+  background: var(--card);
+  border-top: 3px solid var(--blue);
+}
+.education-card-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.brand-logo-frame {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 0.45rem;
+  border-radius: 0.45rem;
+  background: #fff;
+}
+.brand-logo-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.education-logo {
+  width: 5.5rem;
+  height: 4rem;
+}
+.education-logo-wide {
+  width: 10rem;
+}
+.education-card-heading .card-period {
+  margin: 0;
+  text-align: right;
+}
+.education-card.red {
+  border-top-color: var(--red);
+}
+.education-card h3 {
+  margin: 0.75rem 0;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  line-height: 1.1;
+}
+.education-card p {
+  color: var(--muted);
+  line-height: 1.7;
+}
+.education-card > p {
+  margin: 0.75rem 0;
+}
+.education-card .card-period {
+  color: var(--text);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+.education-card .card-title {
+  color: var(--text);
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+.education-card .card-status {
+  color: var(--blue);
+  font-weight: 800;
+}
+.education-card.red .card-status {
+  color: var(--red);
+}
+.education-card ul {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem 1rem;
+  margin-top: 1rem;
+  padding-left: 1.1rem;
+  color: var(--muted);
+  line-height: 1.65;
+}
+.certification-groups {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.experience-timeline {
+  border-left: 1px solid rgba(255, 255, 255, 0.12);
+  margin-left: 1.5rem;
+}
+.experience {
+  position: relative;
+  display: grid;
+  grid-template-columns: 90px minmax(0, 1fr);
+}
+.timeline-marker {
+  position: absolute;
+  left: -25px;
+  width: 50px;
+  height: 50px;
+  display: grid;
+  place-items: center;
+  background: var(--black);
+  border: 1px solid var(--blue);
+}
+.timeline-marker span {
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+.experience-card {
+  min-width: 0;
+  grid-column: 2;
+  margin: 0 0 1.5rem 1.5rem;
+  padding: 2rem;
+  background: var(--secondary);
+}
+.experience-heading {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+.experience-heading-copy {
+  min-width: 0;
+  flex: 1;
+}
+.experience-logo {
+  width: 8rem;
+  height: 4rem;
+}
+.experience-logo-placeholder {
+  width: 8rem;
+  height: 4rem;
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: var(--muted);
+  font-weight: 800;
+}
+.experience-meta {
+  display: flex;
+  justify-content: space-between;
+  color: var(--blue);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+.experience-meta p {
+  min-width: 0;
+  margin: 0;
+}
+.experience-card h3 {
+  margin: 1.2rem 0 0.8rem;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+}
+.experience-context {
+  max-width: 780px;
+  color: var(--muted);
+}
+.experience-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+.experience-columns h4 {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+.experience-columns ul {
+  padding-left: 1.1rem;
+  color: var(--muted);
+  line-height: 1.8;
+}
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+.tag-list span {
+  border: 1px solid rgba(37, 99, 235, 0.35);
+  color: #93c5fd;
+  padding: 0.45rem 0.65rem;
+  font-size: 0.75rem;
+}
+
+.football-section {
+  max-width: none;
+  background: var(--red);
+}
+.football-section .eyebrow {
+  color: white;
+}
+.football-heading h2 {
+  color: white;
+}
+.football-heading {
+  max-width: 780px;
+  margin: 0 auto 2rem;
+}
+.football-heading > p:last-child {
+  color: var(--text);
+  max-width: 560px;
+}
+.football-milestone {
+  display: grid;
+  grid-template-columns: 170px 1fr;
+  align-items: center;
+  gap: 2rem;
+  max-width: 1180px;
+  margin: 0 auto 1rem;
+  padding: 2.5rem;
+  background: var(--black);
+}
+.milestone-age {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin: 0;
+  color: var(--text);
+}
+.milestone-age strong {
+  color: var(--red);
+  font-size: clamp(5rem, 11vw, 8rem);
+  line-height: 0.9;
+  letter-spacing: -0.1em;
+}
+.milestone-age span {
+  font-size: 1.4rem;
+  font-weight: 800;
+}
+.football-milestone h3 {
+  margin: 0.25rem 0 0.6rem;
+  font-size: clamp(1.5rem, 3vw, 2.4rem);
+}
+.football-milestone p:last-child {
+  max-width: 760px;
+  margin-bottom: 0;
+  color: var(--muted);
+}
+.football-stories {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.football-story {
+  min-width: 0;
+  padding: 2rem;
+  background: #09090b;
+}
+.football-story-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.football-logo {
+  width: 5rem;
+  height: 4.25rem;
+}
+.football-logo-district {
+  width: 4rem;
+}
+.football-logo-district img {
+  transform: scale(1.2);
+}
+.football-story-header > div:last-child {
+  min-width: 0;
+}
+.football-story-header .card-period {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+.football-story h3 {
+  margin: 0.35rem 0;
+  font-size: clamp(1.5rem, 2.3vw, 2.2rem);
+  line-height: 1.1;
+  overflow-wrap: anywhere;
+}
+.football-organization {
+  margin: 0;
+  font-weight: 700;
+}
+.football-category {
+  margin: 1.25rem 0 0.35rem;
+  color: var(--text) !important;
+  font-weight: 700;
+}
+.football-story .football-level {
+  margin: 0.2rem 0 1rem;
+  color: #fca5a5;
+  font-weight: 800;
+}
+.football-story .football-description,
+.football-story li {
+  color: var(--muted);
+  line-height: 1.7;
+}
+.football-responsibilities {
+  margin-top: 1.5rem;
+}
+.football-responsibilities h4 {
+  margin-bottom: 0.5rem;
+  color: var(--text);
+}
+.football-story ul {
+  padding-left: 1.1rem;
+  line-height: 1.7;
+}
+.football-highlights {
+  margin-top: 1rem;
+}
+.football-responsibilities ul {
+  margin-top: 0.5rem;
+}
+
+.lessons-section {
+  padding: 5rem 7vw;
+  background: var(--secondary);
+}
+.lesson-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+.lesson-grid article {
+  padding: 1.5rem 1.25rem;
+  border-right: 1px solid rgba(255, 255, 255, 0.12);
+}
+.lesson-grid article:nth-child(3n) {
+  border-right: 0;
+}
+.lesson-grid article:nth-child(n + 4) {
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+.lesson-grid span {
+  color: var(--red);
+  font-size: 0.75rem;
+}
+.lesson-grid h3 {
+  margin: 0.6rem 0;
+  font-size: 1.6rem;
+}
+.lesson-grid p {
+  color: var(--muted);
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+.project-card {
+  min-width: 0;
+  min-height: 390px;
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+  background: var(--card);
+  text-decoration: none;
+  border-bottom: 3px solid var(--blue);
+  transition:
+    transform 0.25s,
+    background 0.25s;
+}
+.project-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.project-logo {
+  width: 4rem;
+  height: 4rem;
+}
+.project-logo-placeholder {
+  width: 4rem;
+  height: 4rem;
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: var(--muted);
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+.project-card.red {
+  border-bottom-color: var(--red);
+}
+.project-card:hover {
+  transform: translateY(-6px);
+  background: #303036;
+}
+.project-index {
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+.project-card > p:first-of-type {
+  margin-top: auto;
+  color: var(--blue);
+  text-transform: uppercase;
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+}
+.project-card.red > p:first-of-type {
+  color: var(--red);
+}
+.project-card h3 {
+  margin: 0.4rem 0;
+  font-size: clamp(2.2rem, 4vw, 4rem);
+}
+.project-link {
+  margin-top: 1rem;
+  font-size: 0.82rem;
+}
+
+.international-section {
+  margin: 0 7vw 8rem;
+  min-height: 0;
+  display: block;
+  padding: 3rem;
+  background: var(--blue);
+}
+.international-section h3 {
+  margin: 2rem 0 0.5rem;
+  font-size: clamp(1.35rem, 2.4vw, 2rem);
+}
+.international-section .eyebrow {
+  color: white;
+}
+.international-section h2 {
+  max-width: none;
+  margin-bottom: 0.2em;
+  line-height: 1.05;
+}
+.international-section > div:last-child > p:last-child {
+  max-width: none;
+  color: #fff;
+  font-size: 1.1rem;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+.skills-grid > div {
+  min-width: 0;
+  background: var(--secondary);
+  padding: 2rem;
+}
+.skills-grid h3 {
+  margin-top: 0;
+  color: var(--muted);
+}
+.skill-row {
+  display: grid;
+  grid-template-columns: minmax(0, 180px) minmax(0, 1fr);
+  gap: 1.5rem;
+  padding: 1.25rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+.skill-row strong {
+  color: #93c5fd;
+}
+.skill-row.red strong {
+  color: #fca5a5;
+}
+.skill-row p {
+  margin: 0;
+  color: var(--muted);
+}
+.language-section {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+.language-section header {
+  margin-bottom: 1.5rem;
+}
+.language-section h3 {
+  margin: 0.35rem 0 0;
+  font-size: clamp(1.7rem, 3vw, 2.5rem);
+}
+.language-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.language-list li {
+  padding: 1.25rem;
+  background: var(--secondary);
+}
+.language-list li > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.language-list span,
+.language-list p {
+  color: var(--muted);
+}
+.language-list p {
+  margin-bottom: 0;
+}
+
+.cv-pdf-viewer {
+  display: block;
+  width: 100%;
+  height: min(78svh, 1100px);
+  min-height: 560px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: white;
+}
+.cv-fallback {
+  margin: 0.75rem 0 0;
+  color: var(--text);
+}
+.cv-fallback a {
+  text-underline-offset: 0.2em;
+}
+
+.contact-section {
+  margin: 0 7vw 5vw;
+  padding: 4rem;
+  background: var(--secondary);
+  border-left: 4px solid var(--red);
+}
+.contact-section > p:not(.eyebrow) {
+  color: var(--muted);
+  font-size: 1.2rem;
+}
+.contact-email {
+  align-self: center;
+  color: var(--text);
+  overflow-wrap: anywhere;
+  text-underline-offset: 0.2em;
+}
+.contact-email:hover {
+  color: white;
+}
+
+.site-footer {
+  max-width: 1440px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2.5rem 7vw;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  color: var(--muted);
+}
+.site-footer a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.detail-view {
+  max-width: 1100px;
+  min-height: 70vh;
+  margin: 0 auto;
+  padding: 130px 7vw 80px;
+}
+.detail-project-logo,
+.detail-project-placeholder {
+  width: 5rem;
+  height: 5rem;
+  margin-bottom: 1.5rem;
+}
+.detail-view h1 {
+  margin: 0.4rem 0;
+  font-size: clamp(4rem, 10vw, 8rem);
+  line-height: 0.9;
+  letter-spacing: -0.07em;
+}
+.back-link {
+  display: inline-block;
+  margin-bottom: 2rem;
+  color: var(--muted);
+  text-decoration: none;
+}
+.detail-summary {
+  max-width: 700px;
+  color: var(--muted);
+  font-size: 1.5rem;
+}
+.detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  margin-top: 2.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+.detail-grid p,
+.detail-grid li {
+  color: var(--muted);
+  line-height: 1.7;
+}
+.not-found {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+@media (max-width: 980px) {
+  .site-header nav {
+    display: none;
+    position: absolute;
+    top: 76px;
+    left: 0;
+    right: 0;
+    padding: 1.5rem 4vw 2rem;
+    flex-direction: column;
+    background: var(--black);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  .site-header nav.open {
+    display: flex;
+  }
+  .menu-button {
+    display: block;
+  }
+  .hero-section {
+    grid-template-columns: 1fr;
+    align-items: center;
+    padding-top: 110px;
+  }
+  .hero-portrait {
+    min-height: 380px;
+  }
+  .hero-image {
+    height: 380px;
+  }
+  .section-editorial,
+  .education-grid,
+  .experience-columns,
+  .football-section,
+  .skills-grid,
+  .detail-grid {
+    grid-template-columns: 1fr;
+  }
+  .projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .lesson-grid {
+    grid-template-columns: 1fr;
+  }
+  .lesson-grid article {
+    border-right: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  }
+  .lesson-grid article:nth-child(n + 4) {
+    border-top: 0;
+  }
+  .lesson-grid article:last-child {
+    border-bottom: 0;
+  }
+  .football-story {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .site-header {
+    height: 64px;
+  }
+  .site-header nav {
+    top: 64px;
+  }
+  .hero-section {
+    min-height: auto;
+    padding: 100px 1.25rem 3rem;
+  }
+  .hero-section h1 {
+    font-size: 4.2rem;
+  }
+  .hero-tagline {
+    font-size: 2.35rem;
+  }
+  .hero-portrait {
+    min-height: 310px;
+  }
+  .hero-image {
+    height: 310px;
+  }
+  .section {
+    padding: 4.5rem 1.25rem;
+  }
+  .section-heading h2,
+  .football-heading h2,
+  .international-section h2,
+  .contact-section h2 {
+    font-size: clamp(2rem, 10vw, 3.2rem);
+    overflow-wrap: anywhere;
+  }
+  .education-card {
+    padding: 1.5rem;
+    min-height: 380px;
+  }
+  .education-card ul {
+    grid-template-columns: 1fr;
+  }
+  .certification-groups {
+    grid-template-columns: 1fr;
+  }
+  .experience-timeline {
+    margin-left: 1.25rem;
+  }
+  .experience {
+    grid-template-columns: 55px minmax(0, 1fr);
+  }
+  .timeline-marker {
+    width: 42px;
+    height: 42px;
+    left: -21px;
+  }
+  .experience-card {
+    margin-left: 0.5rem;
+    padding: 1.25rem;
+  }
+  .experience-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+  .experience-logo {
+    width: 4.5rem;
+    height: 3.5rem;
+  }
+  .experience-card h3 {
+    overflow-wrap: anywhere;
+    font-size: clamp(1.3rem, 7vw, 2rem);
+  }
+  .experience-meta {
+    flex-direction: column;
+  }
+  .education-card-heading {
+    align-items: flex-start;
+  }
+  .education-logo {
+    width: 4.5rem;
+    height: 3.25rem;
+  }
+  .education-logo-wide {
+    width: 7rem;
+  }
+  .football-section {
+    padding: 5rem 1.25rem;
+  }
+  .football-story {
+    padding: 1.5rem;
+  }
+  .football-stories,
+  .football-milestone {
+    grid-template-columns: 1fr;
+  }
+  .football-milestone {
+    padding: 1.5rem;
+    gap: 1rem;
+  }
+  .football-logo {
+    width: 4rem;
+    height: 3.5rem;
+  }
+  .international-section {
+    gap: 1.5rem;
+  }
+  .lessons-section {
+    padding: 5rem 1.25rem;
+  }
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+  .international-section {
+    margin: 0 1.25rem 5rem;
+    padding: 2rem 1.25rem;
+  }
+  .cv-pdf-viewer {
+    height: 75svh;
+    min-height: 420px;
+  }
+  .skills-grid {
+    gap: 1.25rem;
+  }
+  .skill-row {
+    grid-template-columns: 1fr;
+    gap: 0.35rem;
+  }
+  .language-list {
+    grid-template-columns: 1fr;
+  }
+  .contact-section {
+    margin: 0 1.25rem 4rem;
+    padding: 4rem 1.25rem;
+  }
+  .site-footer {
+    padding: 2rem 1.25rem;
+  }
+}
+
+@media (min-width: 1600px) {
+  html {
+    font-size: clamp(19px, 0.8vw, 23px);
+  }
+  .site-header {
+    padding-inline: clamp(2rem, 5vw, 8rem);
+  }
+  .site-header nav a {
+    font-size: clamp(0.78rem, 0.9vw, 1rem);
+  }
+  .hero-section {
+    align-items: start;
+    min-height: min(80svh, 1000px);
+    padding-inline: clamp(2rem, 5vw, 8rem);
+    padding-top: clamp(5rem, 6vh, 7rem);
+    padding-bottom: clamp(1.5rem, 2vw, 2.5rem);
+  }
+  .hero-portrait {
+    align-self: start;
+  }
+  .hero-section h1 {
+    font-size: clamp(9.5rem, 8vw, 11rem);
+  }
+  .hero-tagline {
+    font-size: clamp(4.8rem, 4vw, 6rem);
+  }
+  .hero-image {
+    height: min(72vh, 900px);
+    object-position: center 32%;
+  }
+  .section,
+  .site-footer,
+  .detail-view {
+    max-width: none;
+    padding-inline: clamp(2rem, 5vw, 8rem);
+  }
+  .international-section,
+  .contact-section {
+    margin-inline: clamp(2rem, 5vw, 8rem);
+  }
+  .international-section h2 {
+    max-width: none;
+    font-size: clamp(3rem, 5vw, 6.5rem);
+  }
+  .international-section h2 span {
+    white-space: nowrap;
+  }
+  .football-heading {
+    max-width: 1000px;
+  }
+  .football-heading > p:last-child {
+    max-width: 760px;
+  }
+  .football-milestone {
+    max-width: 1600px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
