@@ -26,7 +26,15 @@ import { projects } from '@/content/projects'
         </div>
         <p>{{ project.category }}</p>
         <h3>{{ project.name }}</h3>
-        <p>{{ project.summary }}</p>
+        <p class="project-card-summary">{{ project.summary }}</p>
+        <ul class="project-highlights" aria-label="Fonctionnalités principales">
+          <li v-for="feature in project.features.slice(0, 4)" :key="feature">{{ feature }}</li>
+        </ul>
+        <div class="project-tech" aria-label="Technologies principales">
+          <span v-for="technology in project.technologies.slice(0, 4)" :key="technology">
+            {{ technology }}
+          </span>
+        </div>
         <span class="project-link">Découvrir le projet →</span>
       </RouterLink>
     </div>

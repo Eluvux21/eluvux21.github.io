@@ -71,12 +71,30 @@ export interface Project {
   name: string
   logo?: string
   category: string
+  type: string
+  status?: string
   summary: string
   context: string
   description: string
   approach: string
+  problem?: string
+  users?: string[]
+  objectives?: string[]
+  features: string[]
   technologies: string[]
+  technologyGroups?: { title: string; items: string[] }[]
+  architecture?: string[]
+  roles?: { title: string; items: string[] }[]
+  business?: string[]
+  skills?: string[]
+  umlPhase?: {
+    title: string
+    tool: string
+    description: string
+    work: string[]
+  }
   highlights: string[]
+  gallery?: GalleryImage[]
   accent: 'blue' | 'red'
   featured?: boolean
 }
