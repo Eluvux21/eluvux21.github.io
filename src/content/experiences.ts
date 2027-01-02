@@ -30,7 +30,7 @@ export const professionalExperiences: ProfessionalExperience[] = [
     company: 'Cobra Coding Club',
     logo: cobraLogo,
     period: '2024 - 2026',
-    role: 'Responsable de l’association',
+    role: 'Responsable de l’association Cobra Coding Club',
     team: 'Ateliers de programmation',
     context:
       'Une association étudiante dédiée à la découverte et à la pratique de la programmation.',
@@ -111,7 +111,7 @@ export const professionalExperiences: ProfessionalExperience[] = [
     company: 'Fnac Darty',
     logo: fnacDartyLogo,
     period: 'Mars 2026 - Juillet 2026',
-    role: 'Développeur backend',
+    role: 'Développeur Fullstack Java/FreeMarker',
     team: 'Navigation Darty',
     context: 'Équipe chargée de l’expérience de navigation sur le site Darty.com.',
     missions: [
@@ -136,10 +136,12 @@ export const professionalExperiences: ProfessionalExperience[] = [
     technologies: [
       'Java',
       'FreeMarker',
+      'Angular',
+      'Datadog',
+      'Playwright',
       'GitLab',
       'Jira',
       'Confluence',
-      'Datadog',
       'SonarQube',
       'Scrum',
       'SAFe',
@@ -170,6 +172,6 @@ export const professionalExperiences: ProfessionalExperience[] = [
       'Partager mon expérience universitaire au Québec avec des étudiants intéressés par cette mobilité.',
     ],
     technologies: [],
-    skills: ['Communication', 'Prise de parole', 'Adaptabilité', 'Représentation'],
+    skills: ['Communication', 'Présentation', 'Prise de parole', 'Adaptabilité', 'Représentation'],
   },
 ]

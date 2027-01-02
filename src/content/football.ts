@@ -14,7 +14,7 @@ export const footballExperiences: FootballExperience[] = [
     role: 'Gardien de but',
     category: 'Football loisir',
     description:
-      'Mes premières années de football se sont déroulées au FC Villemoisson, où j’ai joué gardien de but dans un club de football loisir.',
+      'Mes premières années de football se sont déroulées au FC Villemoisson, où j’ai joué gardien de but dans le club de football loisir de ma ville.',
     responsibilities: [],
     highlights: [],
   },
@@ -25,12 +25,12 @@ export const footballExperiences: FootballExperience[] = [
     period: 'U13 à U17',
     role: 'Gardien de but',
     category: 'Football de compétition',
-    level: 'Régional 1 · plus haut niveau régional',
+    level: 'Régional 1',
     description:
       'En rejoignant le FC Fleury 91, l’un des meilleurs clubs d’Île-de-France, j’ai changé de dimension et évolué au plus haut niveau régional. J’y ai joué gardien de but des catégories U13 à U17.',
     responsibilities: [],
     highlights: [
-      'Découvrir les exigences du football de compétition et l’investissement qu’il demande.',
+      'Découvrir les exigences du football de compétition à haut niveau et l’investissement qu’il demande.',
       'Gérer la pression, communiquer avec mes coéquipiers et décider rapidement pour le collectif.',
     ],
   },
@@ -42,7 +42,7 @@ export const footballExperiences: FootballExperience[] = [
     role: 'Convoqué en sélection départementale',
     category: 'Futsal',
     description:
-      'En parallèle de mon rôle de gardien au FC Fleury 91, j’ai été convoqué pendant deux ans à tous les rassemblements de la sélection de l’Essonne de futsal. Je découvrais alors cette discipline, que je n’avais jamais pratiquée auparavant. J’ai su m’imposer dans les buts face à des gardiens qui jouaient déjà au futsal en club et représenter le District 91 lors de rencontres entre départements.',
+      'En parallèle de mon rôle de gardien au FC Fleury 91, j’ai été convoqué pendant deux ans à tous les rassemblements de la sélection de l’Essonne de futsal. Je découvrais alors cette discipline, que je n’avais jamais pratiquée auparavant. J’ai su m’imposer dans les buts face à des gardiens qui jouaient déjà au futsal en club et représenter le District 91 lors de confrontations entre départements.',
     responsibilities: [],
     highlights: [],
   },
@@ -55,15 +55,16 @@ export const footballExperiences: FootballExperience[] = [
     category: 'U6/U7, puis U14 et U16',
     level: 'Départementale 4 pour les équipes U14 et U16',
     description:
-      'J’ai commencé à entraîner à 16 ans. Dès ma première saison, j’étais responsable de la catégorie U6/U7, qui regroupait une vingtaine d’enfants de 5 à 6 ans. Avec mon entraîneur adjoint, j’ai ensuite créé des équipes U14 puis U16 afin que les jeunes puissent continuer à jouer dans leur club.',
+      'J’ai commencé à entraîner à 16 ans. Dès ma première saison, j’étais responsable de la catégorie U6/U7, qui regroupait une vingtaine d’enfants de 5 à 6 ans. Lors de ma première saison, j’ai également lancé et encadré les entraînements spécifiques pour les gardiens des catégories U8 à U13, une initiative qui n’existait pas encore au sein du club. Suite à cette première saison, avec mon meilleur ami qui est devenu mon entraîneur adjoint, nous avons créé des équipes U14 puis U16 la saison suivante afin que les jeunes puissent continuer à jouer dans leur club.',
     responsibilities: [
       'Concevoir et animer les entraînements, puis assurer le coaching pendant les matchs.',
       'Gérer les convocations, les déplacements, les équipements et les échanges avec les familles.',
       'Suivre la progression individuelle des joueurs et veiller à la cohésion du groupe.',
+      'Créer et développer les entraînements spécifiques des gardiens au FC Villemoisson, en accompagnant l’ensemble des jeunes gardiens du club.'
     ],
     highlights: [
-      'Accompagner pendant deux saisons la progression d’un joueur qui a ensuite rejoint un club de Départementale 1.',
-      'Aider un jeune venant du rugby à découvrir le football et à trouver sa place dans l’équipe.',
+      'Accompagner pendant deux saisons la progression d’un joueur qui a ensuite rejoint un club de Départementale 1, soit un passage de D4 à D1 en deux saisons.',
+      'Aider un jeune venant du rugby à découvrir le football et à trouver sa place dans l’équipe. Il a rapidement su s’adapter et progresser, devenant un joueur clé de l’équipe.',
       'Construire un cadre qui favorise la progression, la confiance et le plaisir de jouer.',
     ],
   },
