@@ -98,8 +98,8 @@ export const footballExperiences: FootballExperience[] = [
     description:
       'Après trois saisons au FC Villemoisson, j’ai rejoint le FC Fleury 91, un club professionnel, pour intégrer l’encadrement de ses équipes féminines U18 évoluant en Régional 1 et Régional 2. Le passage d’un environnement départemental à un cadre régional plus structuré m’a permis de travailler avec un staff et d’approfondir l’accompagnement individuel.',
     responsibilities: [
-      'Pour les U18F R2, prendre une part importante à l’organisation matérielle des rencontres : équipements, maillots et vestiaires.',
-      'Échanger avec l’entraîneur principal sur les situations de match et les ajustements tactiques.',
+      'Pour les U18F R2, prendre une part importante à l’organisation matérielle des rencontres : équipements, maillots, vestiaires, déplacements.',
+      'Échanger et débattre avec l’entraîneur principal sur les situations de match et les ajustements tactiques.',
       'Accompagner les joueuses pendant les séances et apporter des corrections techniques individuelles.',
     ],
     highlights: [
@@ -136,7 +136,7 @@ export const footballExperiences: FootballExperience[] = [
       'Pendant mon année universitaire au Québec, j’ai poursuivi mon engagement dans le football en rejoignant le CF International de Québec.',
     responsibilities: [
       'Participer à la préparation et à l’animation des séances d’entraînement.',
-      'Échanger avec l’entraîneure principale sur les choix techniques et les situations de jeu.',
+      'Échanger et débattre avec l’entraîneure principale sur les choix techniques et les situations de jeu.',
       'Accompagner les joueuses dans leur progression et leur apporter des retours pendant les séances.',
     ],
     highlights: [
