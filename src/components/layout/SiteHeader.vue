@@ -7,8 +7,9 @@ const links = [
   ['profil', 'Qui suis-je ?'],
   ['formation', 'Mon parcours'],
   ['experiences', 'Expériences'],
-  ['football', 'Football'],
   ['projets', 'Projets'],
+  ['football', 'Football'],
+  ['competences', 'Compétences'],
   ['cv', 'Mon CV'],
   ['contact', 'Contact'],
 ]

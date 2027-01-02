@@ -4,7 +4,6 @@ export interface PersonalProfile {
   location: string
   introduction: string
   interests: string[]
-  sports: string[]
   email: string
   photo: string
   photoAlt: string

@@ -24,9 +24,6 @@ import { profile } from '@/content/profile'
         évolué comme gardien de but, j’ai pris une place d’entraîneur auprès de différentes
         catégories.
       </p>
-      <ul class="interest-list" aria-label="Centres d’intérêt">
-        <li v-for="interest in profile.sports" :key="interest">{{ interest }}</li>
-      </ul>
     </div>
   </section>
 </template>

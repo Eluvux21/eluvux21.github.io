@@ -3,6 +3,7 @@ import { epitechLogo } from '@/content/education'
 
 const fnacDartyLogo = new URL('../../assets/Darty-Logo.png', import.meta.url).href
 const cobraLogo = new URL('../../assets/coding_club.jpeg', import.meta.url).href
+const universiteLavalLogo = new URL('../../assets/logo_universite_laval.png', import.meta.url).href
 
 export const professionalExperiences: ProfessionalExperience[] = [
   {
@@ -150,5 +151,25 @@ export const professionalExperiences: ProfessionalExperience[] = [
       'Revues de code',
       'Travail en organisation SAFe',
     ],
+  },
+  {
+    id: 'ambassadeur-international-laval',
+    company: 'Université Laval',
+    logo: universiteLavalLogo,
+    period: '2026 - 2027',
+    role: 'Ambassadeur international Epitech',
+    team: 'Mobilité internationale',
+    context:
+      'Sélectionné par Epitech en tant qu’ambassadeur international auprès de l’Université Laval, au Québec, dans le cadre de ma quatrième année d’études en informatique.',
+    missions: [
+      'Créer des contenus sur les réseaux sociaux pour partager le quotidien à l’Université Laval.',
+      'Participer à des présentations pour présenter la mobilité internationale.',
+      'Répondre aux questions d’étudiants des années inférieures envisageant leur quatrième année à l’Université Laval.',
+    ],
+    achievements: [
+      'Partager mon expérience universitaire au Québec avec des étudiants intéressés par cette mobilité.',
+    ],
+    technologies: [],
+    skills: ['Communication', 'Prise de parole', 'Adaptabilité', 'Représentation'],
   },
 ]

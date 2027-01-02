@@ -20,7 +20,6 @@ export const profile: PersonalProfile = {
     'Gestion de projet',
     'Entrepreneuriat',
   ],
-  sports: ['Course à pied', 'Canicross', 'Cani-VTT'],
 }
 
 export const socialLinks: SocialLink[] = [

@@ -5,9 +5,8 @@ import HeroSection from '@/features/home/HeroSection.vue'
 import ProfileSection from '@/features/about/ProfileSection.vue'
 import EducationSection from '@/features/education/EducationSection.vue'
 import ExperiencesSection from '@/features/experiences/ExperiencesSection.vue'
-import FootballSection from '@/features/football/FootballSection.vue'
 import ProjectsSection from '@/features/projects/ProjectsSection.vue'
-import InternationalSection from '@/features/international/InternationalSection.vue'
+import FootballSection from '@/features/football/FootballSection.vue'
 import SkillsSection from '@/features/skills/SkillsSection.vue'
 import CvSection from '@/features/cv/CvSection.vue'
 import ContactSection from '@/features/contact/ContactSection.vue'
@@ -22,6 +21,7 @@ useReveal(view)
     <ProfileSection />
     <EducationSection />
     <ExperiencesSection />
+    <ProjectsSection />
     <FootballSection />
     <section class="lessons-section" data-reveal>
       <p class="eyebrow">Ce que le terrain m’a appris</p>
@@ -58,8 +58,6 @@ useReveal(view)
         </article>
       </div>
     </section>
-    <ProjectsSection />
-    <InternationalSection />
     <SkillsSection />
     <CvSection />
     <ContactSection />

@@ -12,14 +12,20 @@ describe('données du site', () => {
   })
 
   it('contient les expériences associatives, scolaires et Fnac Darty', () => {
-    expect(professionalExperiences).toHaveLength(5)
+    expect(professionalExperiences).toHaveLength(6)
     expect(professionalExperiences.map((experience) => experience.id)).toEqual([
       'ambassadeur-epitech',
       'cobra-coding-club',
       'commercialite-darty',
       'pipe-care-darty',
       'navigation-darty',
+      'ambassadeur-international-laval',
     ])
+    expect(professionalExperiences[5]).toMatchObject({
+      role: 'Ambassadeur international Epitech',
+      company: 'Université Laval',
+      period: '2026 - 2027',
+    })
   })
 
   it('contient les trois projets détaillés', () => {
